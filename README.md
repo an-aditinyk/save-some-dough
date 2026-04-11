@@ -255,5 +255,5 @@ This project is open source. Add your preferred license (e.g. [MIT](https://open
 </p>
 
 <p align="center">
-  Made with + in Bhubaneswar
+  Made with <3 in Bhubaneswar
 </p>
