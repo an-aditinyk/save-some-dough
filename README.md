@@ -2,7 +2,7 @@
   <img src="docs/images/hero-banner.png" alt="Save Some Dough — Smart Inventory Recovery" width="100%">
 </p>
 
-<h1 align="center">💰 Save Some Dough</h1>
+<h1 align="center">Save Some Dough</h1>
 
 <p align="center">
   <strong>Smart inventory recovery for products that have been sitting on the shelf like they pay rent.</strong>
@@ -19,7 +19,7 @@
 
 ***
 
-## 🤔 Why This Exists
+## Why This Exists
 
 Every retail business has that one product.
 
@@ -33,7 +33,7 @@ This project combines SQL-driven inventory intelligence, Python-based strategy a
 
 ***
 
-## ✨ Features
+## Features
 
 | Feature | What it does |
 |---|---|
@@ -46,16 +46,16 @@ This project combines SQL-driven inventory intelligence, Python-based strategy a
 
 ***
 
-## 🧠 How It Decides What To Do
+## How It Decides What To Do
 
 Three rules. No drama.
 
 ```
 Days since last sale > 180 days?
-    ├── YES → 🎁  BUNDLE: Free with a top-selling item
+    ├── YES → BUNDLE: Free with a top-selling item
     └── NO  → Is the current market price lower than yours?
-                  ├── YES → 💲  REPRICE: Match Market
-                  └── NO  →  🏷️  CLEARANCE SALE
+                  ├── YES → REPRICE: Match Market
+                  └── NO  → CLEARANCE SALE
 ```
 
 The financial impact is estimated with a deceptively simple but powerful formula:
@@ -68,7 +68,7 @@ A 20% annual carrying cost is the standard logistics industry benchmark — cove
 
 ***
 
-## 🏗️ Pipeline Architecture
+## Pipeline Architecture
 
 <p align="center">
   <img src="docs/images/pipeline-arch.png" alt="Pipeline Architecture" width="90%">
@@ -117,7 +117,7 @@ save-some-dough/
 
 ***
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -169,7 +169,7 @@ SOURCE sql/03_automated_strategy.sql;
 
 ***
 
-## ▶️ Running the Project
+## Running the Project
 
 ### Step 1: Generate the strategy output
 
@@ -193,21 +193,21 @@ Open your browser at `http://localhost:8501` and watch your dead stock get a per
 
 ***
 
-## 📊 Dashboard Overview
+## Dashboard Overview
 
-> **📸 Screenshot placeholder** — Take a screenshot of your running Streamlit dashboard and save it to `docs/images/dashboard-overview.png`, then replace this block with:
+> **Screenshot placeholder** — Take a screenshot of your running Streamlit dashboard and save it to `docs/images/dashboard-overview.png`, then replace this block with:
 > `![Dashboard Overview](docs/images/dashboard-overview.png)`
 
 The dashboard surfaces:
 
-- **📦 Total Storage Waste** — the money quietly leaking out of your warehouse
-- **💰 Recoverable Capital** — what you can actually get back if you act now
-- **🎁 Bundling Opportunities** — count of products ready for bundle recovery
-- **📋 Action Table** — searchable, SKU-level strategy recommendations
+- **Total Storage Waste** — the money quietly leaking out of your warehouse
+- **Recoverable Capital** — what you can actually get back if you act now
+- **Bundling Opportunities** — count of products ready for bundle recovery
+- **Action Table** — searchable, SKU-level strategy recommendations
 
 ***
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -221,7 +221,7 @@ The dashboard surfaces:
 
 ***
 
-## 🔮 Future Improvements
+## Future Improvements
 
 The rule-based engine works well, but there's a clear upgrade path:
 
@@ -235,7 +235,7 @@ The rule-based engine works well, but there's a clear upgrade path:
 
 ***
 
-## 👩‍💻 Authors
+## Authors
 
 Built with data, Python, and strong opinions about carrying costs by:
 
@@ -243,7 +243,7 @@ Built with data, Python, and strong opinions about carrying costs by:
 
 ***
 
-## 📜 License
+## License
 
 This project is open source. Add your preferred license (e.g. [MIT](https://opensource.org/licenses/MIT)) here.
 
@@ -255,5 +255,5 @@ This project is open source. Add your preferred license (e.g. [MIT](https://open
 </p>
 
 <p align="center">
-  Made with 🧠 + ☕ in Bhubaneswar
+  Made with + in Bhubaneswar
 </p>
